@@ -1,0 +1,6 @@
+pack.name=Display Player & Mob Health RP [v1.1.1] - by DouarMC
+pack.description=An addon to display player & Mob health. Created by DouarMC
+
+douarmc_display_player_and_mob_health.command.displayhealth.description=Displays the health of entities in the chat.
+douarmc_display_player_and_mob_health.command.displayhealth.failure.health_display_disabled=§cHealth display is currently disabled.
+douarmc_display_player_and_mob_health.command.displayhealth.success=Health display command executed successfully for selected entities.

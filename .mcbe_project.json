@@ -1,0 +1,14 @@
+{
+    "metadata": {
+        "type": "addon",
+        "id": "display_player_and_mob_health",
+        "displayName": "Display Player & Mob Health",
+        "author": "DouarMC",
+        "minecraftProduct": "stable"
+    },
+    "options": {
+        "deploy": {
+            "prompt_to_launch_minecraft": false
+        }
+    }
+}

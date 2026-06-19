@@ -1,0 +1,11 @@
+{
+    "name": "display_player_and_mob_health",
+    "version": "0.0.1",
+    "description": "Addon for Display Player & Mob Health",
+    "license": "MIT",
+    "dependencies": {
+        "@minecraft/debug-utilities": "^1.0.0-beta.1.26.10-stable",
+        "@minecraft/server": "^2.8.0"
+    },
+    "type": "module"
+}
